@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HeadFirst Games: makers of Brightcurse</title>
+<meta name="description" content="HeadFirst Games is an independent studio in Copenhagen making Brightcurse, a cooperative bullet heaven roguelite for 1–4 players. Wishlist it on Steam.">
+<meta name="theme-color" content="#0b0f14">
+
+<!-- Link previews (Discord, Slack, social). og:image and og:url must be absolute URLs. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HeadFirst Games">
+<meta property="og:title" content="HeadFirst Games: makers of Brightcurse">
+<meta property="og:description" content="Cooperative bullet heaven roguelite for 1–4 players. Wishlist Brightcurse on Steam.">
+<meta property="og:url" content="https://headfirstgames.com/">
+<meta property="og:image" content="https://headfirstgames.com/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" as="image" type="image/webp"
+      imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w"
+      imagesizes="(min-width: 1400px) 1400px, 100vw">
+
+<style>
+  :root {
+    --bg: #0b0f14;
+    --bg-raised: #131a22;
+    --text: #e8e4dc;
+    --muted: #9aa3ad;
+    --gold: #d9a54a;
+    --gold-hi: #f0c46b;
+    --line: rgba(255, 255, 255, 0.08);
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  .wrap { width: min(1400px, 100%); margin: 0 auto; }
+
+  header {
+    display: flex;
+    justify-content: center;
+    padding: 28px 20px 24px;
+  }
+  header img { width: clamp(150px, 18vw, 220px); }
+
+  .hero { position: relative; }
+  .hero img { width: 100%; aspect-ratio: 7658 / 4320; object-fit: cover; }
+  /* Fade the bottom edge of the art into the page background */
+  .hero::after {
+    content: "";
+    position: absolute; inset: auto 0 0 0; height: 5%;
+    background: linear-gradient(to bottom, transparent, var(--bg));
+    pointer-events: none;
+  }
+
+  main section {
+    padding: 8px 20px 56px;
+    text-align: center;
+  }
+  .pitch {
+    font-family: var(--serif);
+    font-size: clamp(1.15rem, 2.2vw, 1.5rem);
+    max-width: 38ch;
+    margin: 0 auto 8px;
+  }
+  .sub { color: var(--muted); margin: 0 0 32px; }
+
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 14px;
+    justify-content: center;
+    margin-bottom: 36px;
+  }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 26px;
+    border-radius: 6px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    transition: transform .15s ease, background-color .15s ease, border-color .15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  @media (max-width: 480px) { .btn { width: 100%; max-width: 280px; justify-content: center; } }
+  .btn:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 3px; }
+  .btn svg { width: 22px; height: 22px; flex: none; }
+  .btn-primary { background: var(--gold); color: #1a1206; }
+  .btn-primary:hover { background: var(--gold-hi); }
+  .btn-secondary { border: 1px solid rgba(255,255,255,0.22); color: var(--text); background: var(--bg-raised); }
+  .btn-secondary:hover { border-color: rgba(255,255,255,0.45); }
+
+  /* Steam's widget is a fixed 646px iframe; let it shrink on phones */
+  .steam-widget { display: flex; justify-content: center; }
+  .steam-widget iframe { width: 646px; max-width: 100%; height: 190px; border: 0; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 36px 20px 44px;
+    display: flex; flex-direction: column; align-items: center; gap: 14px;
+    color: var(--muted);
+    font-size: 0.95rem;
+    text-align: center;
+  }
+  footer .label { text-transform: uppercase; letter-spacing: 0.18em; font-size: 0.75rem; }
+  footer .ragnarok img { width: 180px; opacity: .9; transition: opacity .15s ease; }
+  footer .ragnarok:hover img { opacity: 1; }
+  footer .press { color: var(--text); text-underline-offset: 3px; }
+  footer .press:hover { color: var(--gold-hi); }
+  footer small { font-size: 0.8rem; opacity: .7; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .btn { transition: none; }
+    .btn:hover { transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <picture>
+    <source srcset="img/headfirst-logo.webp" type="image/webp">
+    <img src="img/headfirst-logo.png" alt="HeadFirst Games" width="720" height="327">
+  </picture>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <picture>
+      <source type="image/webp"
+              srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w"
+              sizes="(min-width: 1400px) 1400px, 100vw">
+      <img src="img/hero-1920.jpg" width="1920" height="1083"
+           alt="Brightcurse: four heroes stand back to back against a horde of cursed creatures on a frozen battlefield. When light fails, the cursed rise.">
+    </picture>
+  </div>
+
+  <section>
+    <p class="pitch">A cooperative bullet heaven roguelite. Play solo or online with up to four players.</p>
+    <p class="sub">Coming to Steam.</p>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="https://store.steampowered.com/app/5208160/Brightcurse/" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M11.98 0C5.67 0 .5 4.86.02 11.04l6.43 2.66a3.4 3.4 0 0 1 1.92-.59l.19.01 2.86-4.15v-.06a4.53 4.53 0 1 1 4.53 4.53h-.1l-4.08 2.91.01.16a3.4 3.4 0 0 1-6.73.68L.44 15.4A12 12 0 1 0 11.98 0ZM7.54 18.21l-1.47-.61a2.55 2.55 0 1 0 1.4-3.47l1.52.63a1.88 1.88 0 1 1-1.45 3.45Zm11.41-9.3a3.02 3.02 0 1 0-6.04 0 3.02 3.02 0 0 0 6.04 0Zm-5.28-.01a2.27 2.27 0 1 1 4.54 0 2.27 2.27 0 0 1-4.54 0Z"/></svg>
+        Wishlist on Steam
+      </a>
+      <a class="btn btn-secondary" href="https://discord.gg/h6RQ9QbtK" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.32 4.37A19.8 19.8 0 0 0 15.4 2.85a13.6 13.6 0 0 0-.63 1.29 18.4 18.4 0 0 0-5.53 0 12.6 12.6 0 0 0-.64-1.29 19.7 19.7 0 0 0-4.92 1.52C.53 9.05-.32 13.6.1 18.1a19.9 19.9 0 0 0 6.03 3.04c.49-.66.92-1.36 1.29-2.1a12.9 12.9 0 0 1-2.03-.97c.17-.12.34-.25.5-.38a14.2 14.2 0 0 0 12.22 0c.16.13.33.26.5.38-.65.38-1.33.71-2.04.97.37.74.8 1.44 1.29 2.1a19.8 19.8 0 0 0 6.03-3.04c.5-5.2-.84-9.72-3.57-13.73ZM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42 0-1.33.95-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.95 2.42-2.16 2.42Zm7.97 0c-1.19 0-2.16-1.08-2.16-2.42 0-1.33.95-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.95 2.42-2.16 2.42Z"/></svg>
+        Join our Discord
+      </a>
+    </div>
+
+    <div class="steam-widget">
+      <iframe src="https://store.steampowered.com/widget/5208160/" title="Brightcurse on Steam" loading="lazy"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="label">Published by</span>
+  <a class="ragnarok" href="https://www.ragnarok-entertainment.com/" rel="noopener">
+    <img src="img/ragnarok-logo.png" alt="Ragnarok Entertainment" width="440" height="117" loading="lazy">
+  </a>
+  <a class="press" href="https://www.ragnarok-entertainment.com/" rel="noopener">Press &amp; contact</a>
+  <small>&copy; HeadFirst Games. Copenhagen, Denmark.</small>
+</footer>
+
+</body>
+</html>

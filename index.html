@@ -18,6 +18,63 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 
+<link rel="canonical" href="https://headfirstgames.com/">
+
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "HeadFirst Games",
+    "legalName": "Head First ApS",
+    "taxID": "DK32312586",
+    "url": "https://headfirstgames.com/",
+    "logo": "https://headfirstgames.com/img/headfirst-logo.png",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "København",
+      "addressCountry": "DK"
+    },
+    "sameAs": [
+      "https://discord.gg/h6RQ9QbtK"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Brightcurse",
+    "url": "https://store.steampowered.com/app/5208160/Brightcurse/",
+    "image": "https://headfirstgames.com/img/og-image.jpg",
+    "description": "Cooperative bullet heaven roguelite, playable in singleplayer or online multiplayer for up to four players.",
+    "genre": [
+      "Roguelite",
+      "Bullet heaven"
+    ],
+    "gamePlatform": "PC",
+    "playMode": [
+      "SinglePlayer",
+      "CoOp",
+      "MultiPlayer"
+    ],
+    "numberOfPlayers": {
+      "@type": "QuantitativeValue",
+      "minValue": 1,
+      "maxValue": 4
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "HeadFirst Games",
+      "url": "https://headfirstgames.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ragnarok Entertainment",
+      "url": "https://www.ragnarok-entertainment.com/"
+    }
+  }
+]
+</script>
+
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" as="image" type="image/webp"
@@ -55,6 +112,7 @@
     justify-content: center;
     padding: 28px 20px 24px;
   }
+  header h1 { margin: 0; line-height: 0; }
   header img { width: clamp(150px, 18vw, 220px); }
 
   .hero { position: relative; }
@@ -130,10 +188,12 @@
 <body>
 
 <header>
-  <picture>
-    <source srcset="img/headfirst-logo.webp" type="image/webp">
-    <img src="img/headfirst-logo.png" alt="HeadFirst Games" width="720" height="327">
-  </picture>
+  <h1>
+    <picture>
+      <source srcset="img/headfirst-logo.webp" type="image/webp">
+      <img src="img/headfirst-logo.png" alt="HeadFirst Games" width="720" height="327">
+    </picture>
+  </h1>
 </header>
 
 <main class="wrap">
